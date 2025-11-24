@@ -116,6 +116,8 @@ body {
   justify-content: center;
   align-items: center;
   width: 100%;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .masked-text {
@@ -125,7 +127,7 @@ body {
   --placeholder-length: 18; /* "Under development" length */
   --multiplier: 0.167;
   font-family: var(--font-playfair-display), serif;
-  font-size: 3rem;
+  font-size: 1.5rem;
   font-weight: 400;
   letter-spacing: 0.05em;
   margin: 0;
@@ -152,7 +154,19 @@ body {
   animation: shimmer calc(var(--placeholder-length) * var(--multiplier) * 1s) infinite both ease-in-out;
 }
 
+@media (min-width: 640px) {
+  .masked-text {
+    font-size: 2.25rem;
+  }
+}
+
 @media (min-width: 768px) {
+  .masked-text {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
   .masked-text {
     font-size: 4rem;
   }
